@@ -226,6 +226,12 @@ HOUSE_SETTINGS = {
     # of 4 Nov 2026 or later; older ones obey the three above alone.
     "networks": (dict, None),
     "network_overrides": (dict, None),
+    # Where Yandex is asked before AdMob (2 Dec 2026, "the website drives the order"): a list of two-letter
+    # countries, "*" for everywhere, [] for nowhere; "yandex_first_in_overrides" an app's own, by slug, over
+    # it. Absent is the build's own region (RU, BY, KZ ...). It only reorders the networks a build has, and
+    # the off switches above still win. Read only by builds with the library of 2 Dec 2026 or later.
+    "yandex_first_in": (list, None),
+    "yandex_first_in_overrides": (dict, None),
     # How often a running ad is shown, for every ad that does not say itself
     # (RATE below; running_ads, 25 Nov 2026).
     "running_ads_rate": (dict, None),
@@ -419,6 +425,24 @@ def house_settings():
             sys.exit("house_settings.json: network_overrides names '%s', which is not"
                      " a slug in catalog.js" % slug)
         check_switches("network_overrides." + slug, own)
+
+    # The apps drop an entry that is not two letters or "*" - and a list that is not a list is ignored whole -
+    # so a typo would quietly leave the order as built: refused here.
+    def check_countries(where, countries):
+        if not isinstance(countries, list) or len(countries) > 60:
+            sys.exit("house_settings.json: %s must be a list of at most 60 countries" % where)
+        for code in countries:
+            if not isinstance(code, str) or not (code == "*" or (len(code) == 2 and code.isalpha()
+                                                                   and code.isupper())):
+                sys.exit("house_settings.json: %s has %r; a country is two capital letters, or \"*\""
+                         % (where, code))
+    if "yandex_first_in" in settings:
+        check_countries("yandex_first_in", settings["yandex_first_in"])
+    for slug, own in settings.get("yandex_first_in_overrides", {}).items():
+        if slug not in slugs:
+            sys.exit("house_settings.json: yandex_first_in_overrides names '%s', which is not"
+                     " a slug in catalog.js" % slug)
+        check_countries("yandex_first_in_overrides." + slug, own)
     return settings
 
 
