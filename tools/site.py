@@ -742,22 +742,26 @@ def catalog_cards():
     return out
 
 
-MORE_GAMES_PORTFOLIO = "https://play.google.com/store/apps/developer?id=Nessaid+Android+Studio"
 HOUSEADS_MANIFEST = os.path.join(ROOT, "..", "..", "nessaid_ads", "houseads", "src", "main", "AndroidManifest.xml")
 
 
 def cmd_more_games():
     """Writes assets/data/more_games/<slug>.json for every card game, from tools/more_games.json.
 
-    What a card game's "More games" dialog advertises: the other games, in the
-    order tools/more_games.json keeps for it. The app fetches its own file once
-    a day, drops what is installed and itself, and shows the first three of what
-    is left (none left: no button). See nessaid_play_publishing/plans/more-games-button.md.
+    One file a game, and each thing written once: the game's own content (its
+    package, name, descriptions by language, icon) and, under "more", the slugs
+    of the other games in the order tools/more_games.json keeps for it - slugs
+    and nothing else. To advertise from rummy an app reads rummy.json for the
+    order and each slug's own file for what to show; where a game's file is not
+    on the phone it falls back to the words nessaid_ads carries. The app fetches
+    once a day, drops what is installed and itself, and shows the first three of
+    what is left (none left: no button). The Play portfolio is a constant in the
+    apps, not in the files. See nessaid_play_publishing/plans/more-games-button.md.
 
     Generated, never hand-edited: a name, a description or an icon is written in
-    catalog.js once. A game that is not 'available' on Play is left out of the
-    files and stays in the priority, so it appears the day it is live with no
-    edit here and no release of any app.
+    catalog.js once. A game that is not 'available' on Play has no file and is
+    left out of every "more", and stays in the priority, so it appears the day
+    it is live with no edit here and no release of any app.
 
     Fails on a slug that is not in the catalog, a game in its own list, a
     repeat, a missing icon file, and (where ../../nessaid_ads is next to this
@@ -775,8 +779,11 @@ def cmd_more_games():
     directory = os.path.join(ROOT, "assets", "data", "more_games")
     if not os.path.isdir(directory):
         os.makedirs(directory)
-    today = datetime.date.today().isoformat()
-    written = 0
+    def live(slug):
+        item = catalog.get(slug)
+        return item is not None and item["status"] == "available" and bool(item["play"])
+
+    written = set()
     for game, order in sorted(priority.items()):
         if game not in catalog:
             problems.append("%s: not in catalog.js" % game)
@@ -785,28 +792,29 @@ def cmd_more_games():
             problems.append("%s: is in its own list" % game)
         if len(set(order)) != len(order):
             problems.append("%s: a game twice in its list" % game)
-        games = []
         for slug in order:
             if slug not in catalog:
                 problems.append("%s: %s is not in catalog.js" % (game, slug))
-                continue
-            item = catalog[slug]
-            if item["status"] != "available" or not item["play"]:
-                continue
-            icon = item["icon"]
-            if not icon or not os.path.exists(os.path.join(ROOT, icon.lstrip("/"))):
-                problems.append("%s: no icon file for %s" % (game, slug))
-                continue
-            if queries is not None and item["play"] not in queries:
-                problems.append("%s: %s has no <queries> line in houseads' manifest" % (game, item["play"]))
-            games.append({"slug": slug, "package": item["play"], "name": item["name"],
-                          "short": {"en": item["short"]}, "icon": SITE_URL + icon})
-        document = {"version": 1, "for": game, "updated": today,
-                    "portfolio": MORE_GAMES_PORTFOLIO, "games": games}
+        if not live(game):
+            continue
+        item = catalog[game]
+        icon = item["icon"]
+        if not icon or not os.path.exists(os.path.join(ROOT, icon.lstrip("/"))):
+            problems.append("%s: no icon file" % game)
+            continue
+        if queries is not None and item["play"] not in queries:
+            problems.append("%s: %s has no <queries> line in houseads' manifest" % (game, item["play"]))
+        document = {"version": 1, "slug": game, "package": item["play"], "name": item["name"],
+                    "short": {"en": item["short"]}, "icon": SITE_URL + icon,
+                    "more": [slug for slug in order if live(slug)]}
         with io.open(os.path.join(directory, game + ".json"), "w", encoding="utf-8", newline="\n") as out:
             out.write(json.dumps(document, indent=2, ensure_ascii=False) + "\n")
-        written += 1
-    print("more_games: %d files, %s" % (written, "no <queries> check (nessaid_ads not found)" if queries is None
+        written.add(game + ".json")
+    # A game that is not live has no file; one that was and no longer is loses it.
+    for name in os.listdir(directory):
+        if name.endswith(".json") and name not in written:
+            os.remove(os.path.join(directory, name))
+    print("more_games: %d files, %s" % (len(written), "no <queries> check (nessaid_ads not found)" if queries is None
                                         else "<queries> checked against houseads"))
     if problems:
         sys.exit("\n".join(problems))
