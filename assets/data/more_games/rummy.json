@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "rummy",
   "package": "com.nessaid.expressrummy",
-  "name": "Rummy Express",
-  "short": {
+  "title": {
+    "en": "Rummy Express"
+  },
+  "description": {
     "en": "Indian 13-card rummy for two to six friends on their own phones, on a train, a bus or in the same room. No internet, no sign-in."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/rummy.png",

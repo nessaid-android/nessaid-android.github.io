@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "truco",
   "package": "com.nessaid.expresstruco",
-  "name": "Truco Express",
-  "short": {
+  "title": {
+    "en": "Truco Express"
+  },
+  "description": {
     "en": "Truco for two or four players on their own phones: Paulista, Mineiro or Argentino, with the Spanish pack, the envido and flor."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/truco.png",

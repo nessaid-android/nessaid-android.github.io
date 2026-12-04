@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "canasta",
   "package": "com.nessaid.expresscanasta",
-  "name": "Canasta Express",
-  "short": {
+  "title": {
+    "en": "Canasta Express"
+  },
+  "description": {
     "en": "Canasta for four players in two partnerships, or two players, each on their own phone: meld, make canastas, freeze the pile and go out."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/canasta.png",

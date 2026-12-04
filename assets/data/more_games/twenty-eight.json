@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "twenty-eight",
   "package": "com.nessaid.express28",
-  "name": "Twenty Eight Express",
-  "short": {
+  "title": {
+    "en": "Twenty Eight Express"
+  },
+  "description": {
     "en": "Twenty-eight for four players in two pairs or six in two teams, on nearby phones with no internet, and bots for any empty seat."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/twenty-eight.png",

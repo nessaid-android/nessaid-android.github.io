@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "big-two",
   "package": "com.nessaid.expressbigtwo",
-  "name": "Big Two Express",
-  "short": {
+  "title": {
+    "en": "Big Two Express"
+  },
+  "description": {
     "en": "Big Two for four players on their own phones: beat the last play with higher cards or pass, and be first to empty your hand."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/big-two.png",

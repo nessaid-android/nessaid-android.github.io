@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "spades",
   "package": "com.nessaid.expressspades",
-  "name": "Spades Express",
-  "short": {
+  "title": {
+    "en": "Spades Express"
+  },
+  "description": {
     "en": "Spades for four players in two partnerships on their own phones: bid with your partner or bid nil, spades always trump, and the first side to 500 wins."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/spades.png",

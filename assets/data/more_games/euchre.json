@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "euchre",
   "package": "com.nessaid.expresseuchre",
-  "name": "Euchre Express",
-  "short": {
+  "title": {
+    "en": "Euchre Express"
+  },
+  "description": {
     "en": "Euchre for four players in two pairs on their own phones: order it up or pass, the bowers, going alone, and the first side to ten."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/euchre.png",

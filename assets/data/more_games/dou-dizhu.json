@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "dou-dizhu",
   "package": "com.nessaid.expressdoudizhu",
-  "name": "Dou Dizhu Express",
-  "short": {
+  "title": {
+    "en": "Dou Dizhu Express"
+  },
+  "description": {
     "en": "Dou Dizhu for three players on their own phones: bid to be the landlord and play against two farmers, with bombs and the rocket."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/dou-dizhu.png",

@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "tien-len",
   "package": "com.nessaid.expresstienlen",
-  "name": "Tien Len Express",
-  "short": {
+  "title": {
+    "en": "Tien Len Express"
+  },
+  "description": {
     "en": "Tiến lên, Vietnam's own card game, for two to four players on their own phones: runs, runs of pairs, the bombs that beat the twos, and the race to go out."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/tien-len.png",

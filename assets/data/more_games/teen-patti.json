@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "teen-patti",
   "package": "com.nessaid.expressteenpatti",
-  "name": "Teen Patti Express",
-  "short": {
+  "title": {
+    "en": "Teen Patti Express"
+  },
+  "description": {
     "en": "Classic three-card Teen Patti for two to six nearby phones, with no internet and chips that are only ever part of the game."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/teen-patti.png",

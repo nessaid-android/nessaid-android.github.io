@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "bridge",
   "package": "com.nessaid.expressbridge",
-  "name": "Bridge Express",
-  "short": {
+  "title": {
+    "en": "Bridge Express"
+  },
+  "description": {
     "en": "Contract bridge for four players in two pairs on their own phones: an auction for the contract, dummy face up, and scoring deal by deal, the Chicago way."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/bridge.png",

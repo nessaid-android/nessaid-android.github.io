@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "gin-rummy",
   "package": "com.nessaid.expressgin",
-  "name": "Gin Rummy Express",
-  "short": {
+  "title": {
+    "en": "Gin Rummy Express"
+  },
+  "description": {
     "en": "Gin rummy for two players on their own phones, or one against a bot: draw, discard, knock or go gin, played to 100 with the American bonuses."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/gin-rummy.png",

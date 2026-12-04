@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "29",
   "package": "com.nessaid.express29",
-  "name": "29 Express",
-  "short": {
+  "title": {
+    "en": "29 Express"
+  },
+  "description": {
     "en": "29 for four players in two pairs on their own phones: bid from 16 to 28, put the trump face down, and take the points; the first side to six wins."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/29.png",

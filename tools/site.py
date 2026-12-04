@@ -804,8 +804,8 @@ def cmd_more_games():
             continue
         if queries is not None and item["play"] not in queries:
             problems.append("%s: %s has no <queries> line in houseads' manifest" % (game, item["play"]))
-        document = {"version": 1, "slug": game, "package": item["play"], "name": item["name"],
-                    "short": {"en": item["short"]}, "icon": SITE_URL + icon,
+        document = {"version": 1, "slug": game, "package": item["play"],
+                    "title": {"en": item["name"]}, "description": {"en": item["short"]}, "icon": SITE_URL + icon,
                     "more": [slug for slug in order if live(slug)]}
         with io.open(os.path.join(directory, game + ".json"), "w", encoding="utf-8", newline="\n") as out:
             out.write(json.dumps(document, indent=2, ensure_ascii=False) + "\n")

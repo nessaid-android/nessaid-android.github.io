@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "poker",
   "package": "com.nessaid.expresspoker",
-  "name": "Poker Express",
-  "short": {
+  "title": {
+    "en": "Poker Express"
+  },
+  "description": {
     "en": "No-limit Texas hold’em for two to eight nearby phones: blinds, four rounds of betting and a showdown, with chips that are only ever part of the game."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/poker.png",

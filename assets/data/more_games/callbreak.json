@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "callbreak",
   "package": "com.nessaid.expresscallbreak",
-  "name": "Call Break Express",
-  "short": {
+  "title": {
+    "en": "Call Break Express"
+  },
+  "description": {
     "en": "Call Break for four players, each for themselves, on nearby phones: spades are always trumps, everybody calls the tricks they will take, and a call missed costs."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/callbreak.png",

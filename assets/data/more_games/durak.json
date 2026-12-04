@@ -2,8 +2,10 @@
   "version": 1,
   "slug": "durak",
   "package": "com.nessaid.expressdurak",
-  "name": "Durak Express",
-  "short": {
+  "title": {
+    "en": "Durak Express"
+  },
+  "description": {
     "en": "Durak for two to six players on their own phones: Podkidnoy or Perevodnoy, beat every card or pick up, and do not be the fool."
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/durak.png",
