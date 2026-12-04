@@ -772,6 +772,11 @@ def cmd_more_games():
     catalog = catalog_cards()
     with io.open(os.path.join(ROOT, "tools", "more_games.json"), encoding="utf-8") as handle:
         priority = {k: v for k, v in json.load(handle).items() if not k.startswith("_")}
+    texts = {}
+    texts_path = os.path.join(ROOT, "tools", "more_games_texts.json")
+    if os.path.exists(texts_path):
+        with io.open(texts_path, encoding="utf-8") as handle:
+            texts = {k: v for k, v in json.load(handle).items() if not k.startswith("_")}
     queries = None
     if os.path.exists(HOUSEADS_MANIFEST):
         queries = set(re.findall(r'<package android:name="([^"]+)"', read(HOUSEADS_MANIFEST)))
@@ -804,8 +809,13 @@ def cmd_more_games():
             continue
         if queries is not None and item["play"] not in queries:
             problems.append("%s: %s has no <queries> line in houseads' manifest" % (game, item["play"]))
+        # The words of nessaid_ads' house ads where tools/more_games_texts.json has them (copied
+        # by tools/more_games_texts.py, in every language the library carries); else the catalog's
+        # English, so a game that is new has something until its words are copied.
+        words = texts.get(game, {})
         document = {"version": 1, "slug": game, "package": item["play"],
-                    "title": {"en": item["name"]}, "description": {"en": item["short"]}, "icon": SITE_URL + icon,
+                    "title": words.get("title") or {"en": item["name"]},
+                    "description": words.get("description") or {"en": item["short"]}, "icon": SITE_URL + icon,
                     "more": [slug for slug in order if live(slug)]}
         with io.open(os.path.join(directory, game + ".json"), "w", encoding="utf-8", newline="\n") as out:
             out.write(json.dumps(document, indent=2, ensure_ascii=False) + "\n")
