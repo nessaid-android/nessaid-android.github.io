@@ -28,6 +28,12 @@ Run from the repository root:
       and tools/running_ads.json as its "running_ads", the dialogs the apps
       put up; those two are the parts edited by hand.
 
+  python tools/site.py more_games
+      Rewrites assets/data/more_games/<slug>.json, one per card game, from
+      tools/more_games.json (the order each game advertises the others in) and
+      catalog.js. The card games fetch their own file once a day; see
+      nessaid_play_publishing/plans/more-games-button.md.
+
   python tools/site.py runningad <id> <app|greeting|notification|tip>
       Starts assets/data/running_ads/<id>.json, a running ad's content. Fill it
       in, add its entry to tools/running_ads.json, then 'published'. See
@@ -715,6 +721,97 @@ def cmd_published():
                             else "none - no tools/house_settings.json"))
 
 
+def catalog_cards():
+    """slug -> name, short, icon, status, play, for every product, read loosely from catalog.js."""
+    text = read(os.path.join(ROOT, "assets", "js", "catalog.js"))
+    string = r"'((?:[^'\\]|\\.)*)'"
+
+    def unescape(value):
+        return re.sub(r"\\(.)", r"\1", value)
+
+    out = {}
+    for block in re.split(r"\n    \{\n", text)[1:]:
+        slug = re.search(r"^\s*slug: " + string, block, re.M)
+        if not slug:
+            continue
+        fields = {}
+        for key in ("name", "short", "icon", "status", "play", "section"):
+            found = re.search(r"^\s*" + key + r": " + string, block, re.M)
+            fields[key] = unescape(found.group(1)) if found else None
+        out[slug.group(1)] = fields
+    return out
+
+
+MORE_GAMES_PORTFOLIO = "https://play.google.com/store/apps/developer?id=Nessaid+Android+Studio"
+HOUSEADS_MANIFEST = os.path.join(ROOT, "..", "..", "nessaid_ads", "houseads", "src", "main", "AndroidManifest.xml")
+
+
+def cmd_more_games():
+    """Writes assets/data/more_games/<slug>.json for every card game, from tools/more_games.json.
+
+    What a card game's "More games" dialog advertises: the other games, in the
+    order tools/more_games.json keeps for it. The app fetches its own file once
+    a day, drops what is installed and itself, and shows the first three of what
+    is left (none left: no button). See nessaid_play_publishing/plans/more-games-button.md.
+
+    Generated, never hand-edited: a name, a description or an icon is written in
+    catalog.js once. A game that is not 'available' on Play is left out of the
+    files and stays in the priority, so it appears the day it is live with no
+    edit here and no release of any app.
+
+    Fails on a slug that is not in the catalog, a game in its own list, a
+    repeat, a missing icon file, and (where ../../nessaid_ads is next to this
+    repository) a Play package the houseads manifest has no <queries> line
+    for: an app cannot tell that one is installed, and would advertise it to
+    people who have it.
+    """
+    catalog = catalog_cards()
+    with io.open(os.path.join(ROOT, "tools", "more_games.json"), encoding="utf-8") as handle:
+        priority = {k: v for k, v in json.load(handle).items() if not k.startswith("_")}
+    queries = None
+    if os.path.exists(HOUSEADS_MANIFEST):
+        queries = set(re.findall(r'<package android:name="([^"]+)"', read(HOUSEADS_MANIFEST)))
+    problems = []
+    directory = os.path.join(ROOT, "assets", "data", "more_games")
+    if not os.path.isdir(directory):
+        os.makedirs(directory)
+    today = datetime.date.today().isoformat()
+    written = 0
+    for game, order in sorted(priority.items()):
+        if game not in catalog:
+            problems.append("%s: not in catalog.js" % game)
+            continue
+        if game in order:
+            problems.append("%s: is in its own list" % game)
+        if len(set(order)) != len(order):
+            problems.append("%s: a game twice in its list" % game)
+        games = []
+        for slug in order:
+            if slug not in catalog:
+                problems.append("%s: %s is not in catalog.js" % (game, slug))
+                continue
+            item = catalog[slug]
+            if item["status"] != "available" or not item["play"]:
+                continue
+            icon = item["icon"]
+            if not icon or not os.path.exists(os.path.join(ROOT, icon.lstrip("/"))):
+                problems.append("%s: no icon file for %s" % (game, slug))
+                continue
+            if queries is not None and item["play"] not in queries:
+                problems.append("%s: %s has no <queries> line in houseads' manifest" % (game, item["play"]))
+            games.append({"slug": slug, "package": item["play"], "name": item["name"],
+                          "short": {"en": item["short"]}, "icon": SITE_URL + icon})
+        document = {"version": 1, "for": game, "updated": today,
+                    "portfolio": MORE_GAMES_PORTFOLIO, "games": games}
+        with io.open(os.path.join(directory, game + ".json"), "w", encoding="utf-8", newline="\n") as out:
+            out.write(json.dumps(document, indent=2, ensure_ascii=False) + "\n")
+        written += 1
+    print("more_games: %d files, %s" % (written, "no <queries> check (nessaid_ads not found)" if queries is None
+                                        else "<queries> checked against houseads"))
+    if problems:
+        sys.exit("\n".join(problems))
+
+
 def cmd_check():
     problems = []
     known = set()
@@ -763,6 +860,7 @@ COMMANDS = {
     "privacy": (cmd_privacy, 2),
     "sitemap": (cmd_sitemap, 0),
     "published": (cmd_published, 0),
+    "more_games": (cmd_more_games, 0),
     "runningad": (cmd_runningad, 2),
     "check": (cmd_check, 0),
     "serve": (cmd_serve, None),
