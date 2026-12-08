@@ -93,7 +93,10 @@ window.NAS_CATALOG = {
       tags: ['Anti-theft', 'Alarms'],
       facts: [['Requires', 'Android 8.0 or later'], ['Languages', '26'], ['Price', 'Free, contains ads']],
       help: [],
-      videos: []
+      videos: [
+        { youtube: 'T6MyzNlvDJU', short: true, title: 'Phone Guard',
+          summary: 'The alarm when the charger is pulled and when the phone drops off Wi-Fi, stopped with the PIN.' }
+      ]
     },
     {
       slug: 'alarm-clock',
@@ -717,7 +720,10 @@ window.NAS_CATALOG = {
         { slug: 'lost-touch', title: 'When a phone loses touch', summary: 'If a phone drops out, the table waits for it, and the host decides: wait for that player, or drop them and play on.' },
         { slug: 'share-a-win', title: 'Sharing a win', summary: 'When you win a game, Share makes an "I won!" card with the final table, and Android\'s share sheet sends it wherever you choose.' }
       ],
-      videos: []
+      videos: [
+        { youtube: 'H45ayXCNeU4', short: true, title: 'Baraja Española: Spanish Deck',
+          summary: 'Thirteen games of the Spanish pack, and a hand of Brisca played.' }
+      ]
     },
     {
       slug: 'russian-deck',
@@ -741,7 +747,10 @@ window.NAS_CATALOG = {
         { slug: 'lost-touch', title: 'When a phone loses touch', summary: 'If a phone drops out, the table waits for it, and the host decides: wait for that player, or drop them and play on.' },
         { slug: 'share-a-win', title: 'Sharing a win', summary: 'When you win a game, Share makes an "I won!" card with the final table, and Android\'s share sheet sends it wherever you choose.' }
       ],
-      videos: []
+      videos: [
+        { youtube: 'pAY7Soh5hDQ', short: true, title: 'Русские карты: Russian Deck',
+          summary: 'Twelve games of the Russian pack, against bots or with the phones at your table.' }
+      ]
     },
 
     // ------------------------------------------------------------ games
