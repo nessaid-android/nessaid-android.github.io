@@ -752,6 +752,30 @@ window.NAS_CATALOG = {
           summary: 'Twelve games of the Russian pack, against bots or with the phones at your table.' }
       ]
     },
+    {
+      slug: 'pacific-deck',
+      section: 'cards',
+      name: 'Pacific Deck',
+      tagline: 'Twelve card games of Vietnam, the Philippines, Thailand, Japan and Korea.',
+      short: 'Tongits, Phom, Sam Loc, Xi Dach, Lieng, Pok Deng, Lucky 9, Daifugo, Shichinarabe, Babanuki, One Card and Chinese Poker, against bots or with the phones at your table.',
+      icon: '/assets/img/cards/pacific-deck.png',
+      status: 'in-development',
+      play: null,
+      privacy: true,
+      together: true,
+      tags: ['Cards', 'Bluetooth', 'No internet', 'Play nearby'],
+      facts: [['Games', '12'], ['Players', '2 to 6, by game; bots fill the rest'], ['Languages', '21'], ['Internet', 'Not needed'], ['Connects over', 'Bluetooth, Wi-Fi or Nearby'], ['Real money', 'None']],
+      help: [
+        { slug: 'rules', title: 'The rules of the twelve games', summary: 'Tongits, Phom, Sam Loc, Xi Dach, Lieng, Pok Deng, Lucky 9, Daifugo, Shichinarabe, Babanuki, One Card and Chinese Poker, as the app plays them.' },
+        { slug: 'host-a-table', title: 'Host a table', summary: 'One phone hosts the table: it deals, and the others join it.' },
+        { slug: 'join-a-table', title: 'Join a table', summary: 'Tap Join a table and choose the same way the host chose.' },
+        { slug: 'ways-to-connect', title: 'Ways to connect', summary: 'Wi-Fi: every phone on the same Wi-Fi network.' },
+        { slug: 'bots', title: 'Bots', summary: 'A bot is a player with no phone: the host\'s phone plays for it.' },
+        { slug: 'lost-touch', title: 'When a phone loses touch', summary: 'If a phone drops out, the table waits for it, and the host decides: wait for that player, or drop them and play on.' },
+        { slug: 'share-a-win', title: 'Sharing a win', summary: 'When you win a game, Share makes an "I won!" card with the final table, and Android\'s share sheet sends it wherever you choose.' }
+      ],
+      videos: []
+    },
 
     // ------------------------------------------------------------ games
     // Puzzles, arcade games and everything not played with a pack of cards.

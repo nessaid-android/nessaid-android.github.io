@@ -756,6 +756,42 @@
       "zh-TW": "一棵樹、一排排掛著的籃子，還有一顆蛋——或一隻小鴨——在籃子從下方滑過時，筆直跳進下一個籃子。"
     }
   },
+  "pacific-deck": {
+    "title": {
+      "en": "Pacific Deck"
+    },
+    "description": {
+      "en": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 and seven more card games of Vietnam, the Philippines, Thailand, Japan and Korea, against bots or with the phones around your table.",
+      "ar": "تونغيتس وفوم وسام لوك وبوك دنغ ولاكي 9 وسبع ألعاب أخرى من فيتنام والفلبين وتايلاند واليابان وكوريا، ضد الروبوتات أو مع الهواتف حول طاولتك.",
+      "be": "Тонгіц, Фом, Сам Лок, Пок Дэнг, Лакі 9 і яшчэ сем гульняў В’етнама, Філіпін, Тайланда, Японіі і Карэі, супраць ботаў або з тэлефонамі вакол вашага стала.",
+      "bn": "টংগিটস, ফম, সাম লোক, পক ডেং, লাকি 9 এবং আরও সাতটি খেলা, ভিয়েতনাম, ফিলিপাইন, থাইল্যান্ড, জাপান ও কোরিয়ার, বটদের বিরুদ্ধে বা আপনার টেবিলের চারপাশের ফোনের সঙ্গে।",
+      "de": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 und sieben weitere Kartenspiele aus Vietnam, den Philippinen, Thailand, Japan und Korea, gegen Bots oder mit den Handys rund um deinen Tisch.",
+      "es": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 y siete más, de Vietnam, Filipinas, Tailandia, Japón y Corea, contra bots o con los móviles alrededor de tu mesa.",
+      "fil": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 at pito pang laro ng baraha mula Vietnam, Pilipinas, Thailand, Japan at Korea, laban sa mga bot o kasama ang mga telepono sa paligid ng mesa mo.",
+      "fr": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 et sept autres, du Vietnam, des Philippines, de Thaïlande, du Japon et de Corée, contre des bots ou avec les téléphones autour de la table.",
+      "hi": "टोंगिट्स, फोम, सैम लोक, पोक डेंग, लकी 9 और सात और खेल, वियतनाम, फिलीपींस, थाईलैंड, जापान और कोरिया के, बॉट के खिलाफ या अपनी मेज़ के आसपास के फ़ोनों के साथ।",
+      "in": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 dan tujuh lainnya dari Vietnam, Filipina, Thailand, Jepang, dan Korea, melawan bot atau dengan ponsel di sekitar mejamu.",
+      "it": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 e altri sette, da Vietnam, Filippine, Thailandia, Giappone e Corea, contro i bot o con i telefoni intorno al tavolo.",
+      "ja": "トンギッツ、フォム、サムロック、ポックデン、ラッキー9ほか7種。ベトナム、フィリピン、タイ、日本、韓国のカードゲームを、ボット相手に、またはテーブルを囲むスマホで。",
+      "kk": "Тонгитс, Фом, Сам Лок, Пок Дэнг, Лаки 9 және тағы жеті ойын: Вьетнам, Филиппин, Тайланд, Жапония және Корея ойындары, боттармен немесе үстелдің айналасындағы телефондармен.",
+      "ko": "통잇츠, 폼, 삼록, 폭뎅, 럭키 9 외 7가지. 베트남, 필리핀, 태국, 일본, 한국의 카드 게임을 봇과, 또는 테이블에 둘러앉은 휴대폰으로 즐기세요.",
+      "ml": "ടോങ്ഗിറ്റ്സ്, ഫോം, സാം ലോക്, പോക് ഡെങ്, ലക്കി 9 എന്നിവയും ഏഴെണ്ണം കൂടി, വിയറ്റ്നാം, ഫിലിപ്പീൻസ്, തായ്‌ലൻഡ്, ജപ്പാൻ, കൊറിയ എന്നിവിടങ്ങളിലെ കളികൾ, ബോട്ടുകൾക്കെതിരെയോ മേശയ്ക്ക് ചുറ്റുമുള്ള ഫോണുകളോടൊപ്പമോ.",
+      "nl": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 en zeven andere, uit Vietnam, de Filipijnen, Thailand, Japan en Korea, tegen bots of met de telefoons rond je tafel.",
+      "pl": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 i siedem innych, z Wietnamu, Filipin, Tajlandii, Japonii i Korei, przeciw botom lub z telefonami wokół twojego stołu.",
+      "pt": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 e mais sete, do Vietname, Filipinas, Tailândia, Japão e Coreia, contra bots ou com os telemóveis à volta da mesa.",
+      "pt-BR": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 e mais sete, do Vietnã, Filipinas, Tailândia, Japão e Coreia, contra bots ou com os celulares em volta da mesa.",
+      "ru": "Тонгитс, Фом, Сам Лок, Пок Дэнг, Лаки 9 и ещё семь игр Вьетнама, Филиппин, Таиланда, Японии и Кореи: против ботов или с телефонами вокруг вашего стола.",
+      "ta": "டோங்கிட்ஸ், ஃபோம், சாம் லோக், போக் டெங், லக்கி 9 மற்றும் இன்னும் ஏழு: வியட்நாம், பிலிப்பைன்ஸ், தாய்லாந்து, ஜப்பான், கொரியா விளையாட்டுகள், போட்களுக்கு எதிராகவோ மேசையைச் சுற்றியுள்ள தொலைபேசிகளுடனோ.",
+      "th": "ตองกิต ฟอม ซัมล็อก ป๊อกเด้ง ลักกี้ 9 และอีก 7 เกมจากเวียดนาม ฟิลิปปินส์ ไทย ญี่ปุ่น และเกาหลี เล่นกับบอทหรือกับโทรศัพท์รอบโต๊ะของคุณ",
+      "tr": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 ve yedi tane daha, Vietnam, Filipinler, Tayland, Japonya ve Kore’den, botlara karşı ya da masanın etrafındaki telefonlarla.",
+      "uk": "Тонгітс, Фом, Сам Лок, Пок Денг, Лакі 9 і ще сім ігор В’єтнаму, Філіппін, Таїланду, Японії та Кореї: проти ботів або з телефонами навколо вашого столу.",
+      "ur": "ٹونگٹس، فوم، سام لوک، پوک ڈینگ، لکی 9 اور سات مزید، ویتنام، فلپائن، تھائی لینڈ، جاپان اور کوریا کے، بوٹس کے خلاف یا میز کے گرد فونز کے ساتھ۔",
+      "uz": "Tongits, Phom, Sam Loc, Pok Deng, Lucky 9 va yana yettitasi: Vetnam, Filippin, Tailand, Yaponiya va Koreya o‘yinlari, botlarga qarshi yoki stol atrofidagi telefonlar bilan.",
+      "vi": "Tongits, Phỏm, Sâm Lốc, Pok Deng, Lucky 9 và bảy trò nữa từ Việt Nam, Philippines, Thái Lan, Nhật Bản và Hàn Quốc, chơi với máy hoặc cùng điện thoại quanh bàn của bạn.",
+      "zh": "Tongits、Phom、Sâm Lốc、Pok Deng、Lucky 9 等，来自越南、菲律宾、泰国、日本和韩国，可对战机器人，或与围坐牌桌的手机一起玩。",
+      "zh-TW": "Tongits、Phom、Sâm Lốc、Pok Deng、Lucky 9 等，來自越南、菲律賓、泰國、日本與韓國，可對戰機器人，或與圍坐牌桌的手機一起玩。"
+    }
+  },
   "phone-guard": {
     "title": {
       "en": "Phone Guard"
