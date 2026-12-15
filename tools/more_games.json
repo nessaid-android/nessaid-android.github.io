@@ -163,13 +163,13 @@
   "canasta": [
     "gin-rummy",
     "rummy",
+    "spanish-deck",
     "bridge",
     "spades",
     "poker",
     "euchre",
     "truco",
     "durak",
-    "spanish-deck",
     "callbreak",
     "teen-patti",
     "pacific-deck",
@@ -203,6 +203,7 @@
   "bridge": [
     "spades",
     "euchre",
+    "russian-deck",
     "canasta",
     "poker",
     "gin-rummy",
@@ -217,7 +218,6 @@
     "dou-dizhu",
     "tien-len",
     "truco",
-    "russian-deck",
     "spanish-deck"
   ],
   "big-two": [

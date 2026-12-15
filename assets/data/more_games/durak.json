@@ -38,6 +38,7 @@
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/durak.png",
   "more": [
+    "russian-deck",
     "poker",
     "bridge",
     "canasta",
@@ -52,6 +53,7 @@
     "twenty-eight",
     "29",
     "dou-dizhu",
-    "tien-len"
+    "tien-len",
+    "spanish-deck"
   ]
 }

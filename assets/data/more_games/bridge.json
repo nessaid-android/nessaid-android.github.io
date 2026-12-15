@@ -40,6 +40,7 @@
   "more": [
     "spades",
     "euchre",
+    "russian-deck",
     "canasta",
     "poker",
     "gin-rummy",
@@ -52,6 +53,7 @@
     "big-two",
     "dou-dizhu",
     "tien-len",
-    "truco"
+    "truco",
+    "spanish-deck"
   ]
 }

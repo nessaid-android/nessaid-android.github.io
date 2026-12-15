@@ -40,6 +40,7 @@
   "more": [
     "gin-rummy",
     "rummy",
+    "spanish-deck",
     "bridge",
     "spades",
     "poker",
@@ -52,6 +53,7 @@
     "29",
     "big-two",
     "dou-dizhu",
-    "tien-len"
+    "tien-len",
+    "russian-deck"
   ]
 }

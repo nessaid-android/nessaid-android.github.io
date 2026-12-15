@@ -38,6 +38,7 @@
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/truco.png",
   "more": [
+    "spanish-deck",
     "canasta",
     "poker",
     "bridge",
@@ -52,6 +53,7 @@
     "29",
     "big-two",
     "dou-dizhu",
-    "tien-len"
+    "tien-len",
+    "russian-deck"
   ]
 }
