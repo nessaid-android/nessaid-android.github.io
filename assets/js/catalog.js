@@ -113,7 +113,9 @@ window.NAS_CATALOG = {
       help: [],
       videos: [
         { youtube: 'cAR1LPF74M4', short: true, title: 'What it does',
-          summary: 'Alarms and when each rings next, one alarm\'s own settings and repeat rule, timers and stopwatches, and an alarm ringing over the lock screen.' }
+          summary: 'Alarms and when each rings next, one alarm\'s own settings and repeat rule, timers and stopwatches, and an alarm ringing over the lock screen.' },
+        { youtube: 'fWCjEUzAQ-A', title: 'After a restart, phone left locked',
+          summary: 'Four alarm apps on one phone, restarted and left at the PIN screen: which alarms still ring, on time, with a screen to stop them.' }
       ]
     },
     {
