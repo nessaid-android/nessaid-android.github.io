@@ -785,8 +785,8 @@ window.NAS_CATALOG = {
       tagline: 'Nine card games of the Arab world.',
       short: 'Tarneeb, Baloot, Kout Bou Sitta, Estimation, Trix, Batak, King, Basra and Pisti, against bots or with the phones at your table.',
       icon: '/assets/img/cards/arabian-deck.png',
-      status: 'in-development',
-      play: null,
+      status: 'available',
+      play: 'com.nessaid.expressarabiandeck',
       privacy: true,
       together: true,
       tags: ['Cards', 'Bluetooth', 'No internet', 'Play nearby'],
@@ -800,7 +800,10 @@ window.NAS_CATALOG = {
         { slug: 'lost-touch', title: 'When a phone loses touch', summary: 'If a phone drops out, the table waits for it, and the host decides: wait for that player, or drop them and play on.' },
         { slug: 'share-a-win', title: 'Sharing a win', summary: 'When you win a game, Share makes an "I won!" card with the final table, and Android\'s share sheet sends it wherever you choose.' }
       ],
-      videos: []
+      videos: [
+        { youtube: 'zhSx5ryadfo', short: true, title: 'Arabian Deck',
+          summary: 'Nine card games of the Arab world, and a hand of Basra played.' }
+      ]
     },
     {
       slug: 'latin-american-deck',
@@ -809,8 +812,8 @@ window.NAS_CATALOG = {
       tagline: 'Ten card games of Latin America.',
       short: 'Buraco, Tranca, Pife, Cacheta, Carioca, Conquián, Cuarenta, Copas, Burro and Duvido, against bots or with the phones at your table.',
       icon: '/assets/img/cards/latin-american-deck.png',
-      status: 'in-development',
-      play: null,
+      status: 'available',
+      play: 'com.nessaid.expresslatinamericandeck',
       privacy: true,
       together: true,
       tags: ['Cards', 'Bluetooth', 'No internet', 'Play nearby'],
@@ -824,7 +827,10 @@ window.NAS_CATALOG = {
         { slug: 'lost-touch', title: 'When a phone loses touch', summary: 'If a phone drops out, the table waits for it, and the host decides: wait for that player, or drop them and play on.' },
         { slug: 'share-a-win', title: 'Sharing a win', summary: 'When you win a game, Share makes an "I won!" card with the final table, and Android\'s share sheet sends it wherever you choose.' }
       ],
-      videos: []
+      videos: [
+        { youtube: 'WK-bipdE6MI', short: true, title: 'Latin American Deck',
+          summary: 'Ten card games of Latin America, and a hand of Copas played.' }
+      ]
     },
 
     // ------------------------------------------------------------ games
