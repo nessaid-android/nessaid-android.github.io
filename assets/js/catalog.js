@@ -761,8 +761,8 @@ window.NAS_CATALOG = {
       tagline: 'Eight card games of Vietnam, the Philippines, Japan and Korea.',
       short: 'Tongits, Phom, Sâm Lốc, Daifugo, Shichinarabe, Babanuki, One Card and Chinese Poker, against bots or with the phones at your table.',
       icon: '/assets/img/cards/pacific-deck.png',
-      status: 'in-development',
-      play: null,
+      status: 'available',
+      play: 'com.nessaid.expresspacificdeck',
       privacy: true,
       together: true,
       tags: ['Cards', 'Bluetooth', 'No internet', 'Play nearby'],
@@ -776,7 +776,10 @@ window.NAS_CATALOG = {
         { slug: 'lost-touch', title: 'When a phone loses touch', summary: 'If a phone drops out, the table waits for it, and the host decides: wait for that player, or drop them and play on.' },
         { slug: 'share-a-win', title: 'Sharing a win', summary: 'When you win a game, Share makes an "I won!" card with the final table, and Android\'s share sheet sends it wherever you choose.' }
       ],
-      videos: []
+      videos: [
+        { youtube: '1Ccx1K-IMYw', short: true, title: 'Pacific Deck',
+          summary: 'Eight card games of Vietnam, the Philippines, Japan and Korea, played at one table.' }
+      ]
     },
     {
       slug: 'banker-deck',
