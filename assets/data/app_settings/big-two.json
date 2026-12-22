@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "slug": "big-two",
+  "felt_banner": {
+    "on": false,
+    "chance": 0.3333
+  }
+}

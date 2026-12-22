@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "slug": "russian-deck",
+  "felt_banner": {
+    "on": false,
+    "chance": 0.3333
+  }
+}
