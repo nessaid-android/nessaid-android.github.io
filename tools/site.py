@@ -238,10 +238,30 @@ HOUSE_SETTINGS = {
     # the off switches above still win. Read only by builds with the library of 2 Dec 2026 or later.
     "yandex_first_in": (list, None),
     "yandex_first_in_overrides": (dict, None),
+    # A line of the site's own in an ad slot that has no ad in it (Dec 2026): "message" for every app, and
+    # "message_overrides" one app's, by slug. MESSAGE below. Shown only by builds with the library of
+    # 26 Dec 2026 or later, in the apps that draw one; the others never look. Absent is the app's own words.
+    "message": (dict, None),
+    "message_overrides": (dict, None),
     # How often a running ad is shown, for every ad that does not say itself
     # (RATE below; running_ads, 25 Nov 2026).
     "running_ads_rate": (dict, None),
 }
+
+# What a "message" is made of, all three needed. "text" and "button" are one
+# string for everybody, or language to string with "en" in it.
+MESSAGE = {
+    "text": ((str, dict), None),
+    "button": ((str, dict), None),
+    "intent": (dict, None),
+}
+MESSAGE_TEXT_MOST = 90
+MESSAGE_BUTTON_MOST = 24
+# Where its button may lead: Google Play and this site. The apps hold a message
+# to the same list (HouseMessage in nessaid_ads) and drop one that leads
+# anywhere else whole, so this one is about hearing of it here.
+MESSAGE_LINKS = ("market://details?", "market://dev?", "market://search?",
+                 "https://play.google.com/store/", "https://nessaid-android.github.io/")
 
 # How often a running ad is shown: "running_ads_rate" in house_settings.json is
 # every ad's default, and "rate" in an ad's own content is its own, key by key.
@@ -368,6 +388,35 @@ def check_promo(promo):
         print("note: promo.until (%s) has passed; the apps ignore the promotion" % until)
 
 
+def check_message(where, message):
+    """One message: its three keys, its words in each language, and a link the apps would open."""
+    def refuse(problem):
+        sys.exit("house_settings.json: %s%s" % (where, problem))
+    if not isinstance(message, dict):
+        refuse(" must be an object")
+    check_keys(where + ".", message, MESSAGE)
+    for key in MESSAGE:
+        if key not in message:
+            refuse(" needs \"%s\"; the apps drop a message without it" % key)
+    for key, most in (("text", MESSAGE_TEXT_MOST), ("button", MESSAGE_BUTTON_MOST)):
+        words_of = message[key]
+        if isinstance(words_of, str):
+            words_of = {"en": words_of}
+        if "en" not in words_of:
+            refuse(".%s needs \"en\", for a phone in a language it does not have" % key)
+        for language, line in words_of.items():
+            if language not in LANGUAGES:
+                refuse(".%s has language '%s'; known: %s" % (key, language, ", ".join(LANGUAGES)))
+            # An empty or a long line is dropped by the apps, and that language reads English.
+            if not isinstance(line, str) or not 1 <= len(line.strip()) <= most:
+                refuse(".%s for %s must be 1..%d characters" % (key, language, most))
+    check_keys(where + ".intent.", message["intent"], {"data": (str, None)})
+    link = message["intent"].get("data", "")
+    if not link.startswith(MESSAGE_LINKS) or any(c <= " " or c == "\\" or c >= "\x7f" for c in link):
+        refuse(".intent.data is %r; it may lead to Google Play or this site only: %s"
+               % (link, ", ".join(MESSAGE_LINKS)))
+
+
 def house_settings():
     """tools/house_settings.json, checked. None when there is no such file.
 
@@ -449,6 +498,13 @@ def house_settings():
             sys.exit("house_settings.json: yandex_first_in_overrides names '%s', which is not"
                      " a slug in catalog.js" % slug)
         check_countries("yandex_first_in_overrides." + slug, own)
+    if "message" in settings:
+        check_message("message", settings["message"])
+    for slug, own in settings.get("message_overrides", {}).items():
+        if slug not in slugs:
+            sys.exit("house_settings.json: message_overrides names '%s', which is not"
+                     " a slug in catalog.js" % slug)
+        check_message("message_overrides." + slug, own)
     return settings
 
 

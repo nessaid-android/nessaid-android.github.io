@@ -29,6 +29,7 @@ assets/js/site.js           header, footer, cards, product header, help and vide
 assets/img/                 logo, favicon, product icons
 templates/                  starting points for new pages (not linked, not indexed)
 tools/site.py               creates pages from the templates; sitemap; checks
+tools/test_site.py          its tests: the checks on the ad messages in house_settings.json
 sitemap.xml, robots.txt     for search engines
 .nojekyll                   serve files as they are, without Jekyll
 ```
@@ -269,6 +270,7 @@ scrolls sideways and scales them to one height.
 ## Publishing checklist
 
 - `python tools/site.py check` reports nothing.
+- After a change to `tools/site.py`: `python -m unittest discover tools` passes.
 - `python tools/site.py sitemap` after adding or removing pages.
 - Previewed with `serve`, at Auto, Mobile and Desktop.
 - A privacy page changed? Update its "Last updated" date.
