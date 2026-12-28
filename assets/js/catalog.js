@@ -782,6 +782,54 @@ window.NAS_CATALOG = {
       ]
     },
     {
+      slug: 'north-american-deck',
+      section: 'cards',
+      name: 'North American Deck',
+      tagline: 'Thirteen card games of the United States and Canada.',
+      short: 'Crazy Eights, Mau-Mau, Hearts, Oh Hell, Pinochle, Cribbage, Bid Whist, Pitch, Five Hundred, Tonk and Rummy 500, Bourré, Sheepshead and Hand and Foot, against bots or with the phones at your table.',
+      icon: '/assets/img/cards/north-american-deck.png',
+      status: 'in-development',
+      play: null,
+      privacy: true,
+      together: true,
+      tags: ['Cards', 'Bluetooth', 'No internet', 'Play nearby'],
+      facts: [['Games', 'Thirteen'], ['Players', '2 to 6, by game; bots fill the rest'], ['Languages', '21'], ['Internet', 'Not needed'], ['Connects over', 'Bluetooth, Wi-Fi or Nearby'], ['Real money', 'None']],
+      help: [
+        { slug: 'rules', title: 'The rules of the thirteen games', summary: 'Crazy Eights, Mau-Mau, Hearts, Oh Hell, Pinochle, Cribbage, Bid Whist, Pitch, Five Hundred, Tonk and Rummy 500, Bourré, Sheepshead and Hand and Foot, as the app plays them.' },
+        { slug: 'host-a-table', title: 'Host a table', summary: 'One phone hosts the table: it deals, and the others join it.' },
+        { slug: 'join-a-table', title: 'Join a table', summary: 'Tap Join a table and choose the same way the host chose.' },
+        { slug: 'ways-to-connect', title: 'Ways to connect', summary: 'Wi-Fi: every phone on the same Wi-Fi network.' },
+        { slug: 'bots', title: 'Bots', summary: 'A bot is a player with no phone: the host\'s phone plays for it.' },
+        { slug: 'lost-touch', title: 'When a phone loses touch', summary: 'If a phone drops out, the table waits for it, and the host decides: wait for that player, or drop them and play on.' },
+        { slug: 'share-a-win', title: 'Sharing a win', summary: 'When you win a game, Share makes an "I won!" card with the final table, and Android\'s share sheet sends it wherever you choose.' }
+      ],
+      videos: []
+    },
+    {
+      slug: 'euro-deck',
+      section: 'cards',
+      name: 'Euro Deck',
+      tagline: 'Twelve card games of Europe.',
+      short: 'Switch, Mau-Mau / Makao / Prší, Belote and Coinche, Skat, Doppelkopf, Schafkopf, Jass (Schieber), Mariáš, Klaverjassen, Schnapsen, Tressette and Three-card Brag, against bots or with the phones at your table.',
+      icon: '/assets/img/cards/euro-deck.png',
+      status: 'in-development',
+      play: null,
+      privacy: true,
+      together: true,
+      tags: ['Cards', 'Bluetooth', 'No internet', 'Play nearby'],
+      facts: [['Games', 'Twelve'], ['Players', '2 to 6, by game; bots fill the rest'], ['Languages', '21'], ['Internet', 'Not needed'], ['Connects over', 'Bluetooth, Wi-Fi or Nearby'], ['Real money', 'None']],
+      help: [
+        { slug: 'rules', title: 'The rules of the twelve games', summary: 'Switch, Mau-Mau / Makao / Prší, Belote and Coinche, Skat, Doppelkopf, Schafkopf, Jass (Schieber), Mariáš, Klaverjassen, Schnapsen, Tressette and Three-card Brag, as the app plays them.' },
+        { slug: 'host-a-table', title: 'Host a table', summary: 'One phone hosts the table: it deals, and the others join it.' },
+        { slug: 'join-a-table', title: 'Join a table', summary: 'Tap Join a table and choose the same way the host chose.' },
+        { slug: 'ways-to-connect', title: 'Ways to connect', summary: 'Wi-Fi: every phone on the same Wi-Fi network.' },
+        { slug: 'bots', title: 'Bots', summary: 'A bot is a player with no phone: the host\'s phone plays for it.' },
+        { slug: 'lost-touch', title: 'When a phone loses touch', summary: 'If a phone drops out, the table waits for it, and the host decides: wait for that player, or drop them and play on.' },
+        { slug: 'share-a-win', title: 'Sharing a win', summary: 'When you win a game, Share makes an "I won!" card with the final table, and Android\'s share sheet sends it wherever you choose.' }
+      ],
+      videos: []
+    },
+    {
       slug: 'banker-deck',
       section: 'cards',
       name: 'Banker Deck',

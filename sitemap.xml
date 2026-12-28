@@ -37,10 +37,14 @@
   <url><loc>https://nessaid-android.github.io/cards/durak/privacy.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/euchre/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/euchre/privacy.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/euro-deck/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/euro-deck/privacy.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/gin-rummy/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/gin-rummy/privacy.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/latin-american-deck/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/latin-american-deck/privacy.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/north-american-deck/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/north-american-deck/privacy.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/pacific-deck/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/pacific-deck/privacy.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/poker/</loc><lastmod>2026-12-28</lastmod></url>
@@ -175,6 +179,15 @@
   <url><loc>https://nessaid-android.github.io/cards/euchre/help/share-a-win.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/euchre/help/ways-to-connect.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/euchre/videos/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/euro-deck/help/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/euro-deck/help/bots.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/euro-deck/help/host-a-table.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/euro-deck/help/join-a-table.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/euro-deck/help/lost-touch.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/euro-deck/help/rules.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/euro-deck/help/share-a-win.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/euro-deck/help/ways-to-connect.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/euro-deck/videos/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/gin-rummy/help/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/gin-rummy/help/bots.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/gin-rummy/help/host-a-table.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -193,6 +206,15 @@
   <url><loc>https://nessaid-android.github.io/cards/latin-american-deck/help/share-a-win.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/latin-american-deck/help/ways-to-connect.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/latin-american-deck/videos/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/north-american-deck/help/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/north-american-deck/help/bots.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/north-american-deck/help/host-a-table.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/north-american-deck/help/join-a-table.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/north-american-deck/help/lost-touch.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/north-american-deck/help/rules.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/north-american-deck/help/share-a-win.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/north-american-deck/help/ways-to-connect.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://nessaid-android.github.io/cards/north-american-deck/videos/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/pacific-deck/help/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/pacific-deck/help/bots.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://nessaid-android.github.io/cards/pacific-deck/help/host-a-table.html</loc><lastmod>2026-12-28</lastmod></url>
