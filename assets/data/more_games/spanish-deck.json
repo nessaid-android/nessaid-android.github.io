@@ -49,6 +49,7 @@
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/spanish-deck.png",
   "more": [
+    "banker-deck",
     "truco",
     "canasta",
     "latin-american-deck",

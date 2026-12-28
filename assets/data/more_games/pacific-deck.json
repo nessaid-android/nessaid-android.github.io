@@ -49,6 +49,7 @@
   },
   "icon": "https://nessaid-android.github.io/assets/img/cards/pacific-deck.png",
   "more": [
+    "banker-deck",
     "tien-len",
     "big-two",
     "dou-dizhu",

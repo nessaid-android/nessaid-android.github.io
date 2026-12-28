@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "slug": "banker-deck",
+  "package": "com.nessaid.expressbankerdeck",
+  "title": {
+    "en": "Banker Deck"
+  },
+  "description": {
+    "en": "Blackjack, Baccarat, Oicho-Kabu, Andar Bahar, Dragon Tiger, Siete y medio, Xì Dách, Liêng, Pok Deng and Lucky 9, against bots or with the phones at your table."
+  },
+  "icon": "https://nessaid-android.github.io/assets/img/cards/banker-deck.png",
+  "more": [
+    "spanish-deck",
+    "pacific-deck",
+    "poker",
+    "teen-patti",
+    "rummy",
+    "gin-rummy",
+    "twenty-eight",
+    "29",
+    "callbreak",
+    "arabian-deck",
+    "latin-american-deck",
+    "russian-deck",
+    "canasta",
+    "bridge",
+    "spades",
+    "euchre",
+    "big-two",
+    "dou-dizhu",
+    "tien-len",
+    "durak",
+    "truco"
+  ]
+}
