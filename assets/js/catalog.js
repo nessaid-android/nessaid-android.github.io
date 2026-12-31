@@ -704,17 +704,17 @@ window.NAS_CATALOG = {
       slug: 'spanish-deck',
       section: 'cards',
       name: 'Baraja Española: Spanish Deck',
-      tagline: 'Thirteen games of the Spanish pack.',
-      short: 'Brisca, Tute, Guiñote, Escoba, Cinquillo, Chinchón, Mus, Sueca, Butifarra, Pocha, Ronda, Siete y medio and Julepe, against bots or with the phones at your table.',
+      tagline: 'Twelve games of the Spanish pack.',
+      short: 'Brisca, Tute, Guiñote, Escoba, Cinquillo, Chinchón, Mus, Sueca, Butifarra, Pocha, Ronda and Julepe, against bots or with the phones at your table.',
       icon: '/assets/img/cards/spanish-deck.png',
       status: 'available',
       play: 'com.nessaid.expressspanishdeck',
       privacy: true,
       together: true,
       tags: ['Cards', 'Bluetooth', 'No internet', 'Play nearby'],
-      facts: [['Games', '13'], ['Players', '2 to 6, by game; bots fill the rest'], ['Languages', '14'], ['Internet', 'Not needed'], ['Connects over', 'Bluetooth, Wi-Fi or Nearby'], ['Real money', 'None']],
+      facts: [['Games', '12'], ['Players', '2 to 6, by game; bots fill the rest'], ['Languages', '14'], ['Internet', 'Not needed'], ['Connects over', 'Bluetooth, Wi-Fi or Nearby'], ['Real money', 'None']],
       help: [
-        { slug: 'rules', title: 'The rules of the thirteen games', summary: 'Brisca, Tute, Guiñote, Escoba, Cinquillo, Chinchón, Mus, Sueca, Butifarra, Pocha, Ronda, Siete y medio and Julepe, as the app plays them.' },
+        { slug: 'rules', title: 'The rules of the twelve games', summary: 'Brisca, Tute, Guiñote, Escoba, Cinquillo, Chinchón, Mus, Sueca, Butifarra, Pocha, Ronda and Julepe, as the app plays them.' },
         { slug: 'host-a-table', title: 'Host a table', summary: 'One phone hosts the table: it deals, and the others join it.' },
         { slug: 'join-a-table', title: 'Join a table', summary: 'Tap Join a table and choose the same way the host chose.' },
         { slug: 'ways-to-connect', title: 'Ways to connect', summary: 'Wi-Fi: every phone on the same Wi-Fi network.' },
@@ -724,7 +724,7 @@ window.NAS_CATALOG = {
       ],
       videos: [
         { youtube: 'H45ayXCNeU4', short: true, title: 'Baraja Española: Spanish Deck',
-          summary: 'Thirteen games of the Spanish pack, and a hand of Brisca played.' }
+          summary: 'Games of the Spanish pack, and a hand of Brisca played.' }
       ]
     },
     {
