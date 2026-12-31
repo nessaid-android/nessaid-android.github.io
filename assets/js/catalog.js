@@ -758,17 +758,17 @@ window.NAS_CATALOG = {
       slug: 'pacific-deck',
       section: 'cards',
       name: 'Pacific Deck',
-      tagline: 'Eight card games of Vietnam, the Philippines, Japan and Korea.',
-      short: 'Tongits, Phom, Sâm Lốc, Daifugo, Shichinarabe, Babanuki, One Card and Chinese Poker, against bots or with the phones at your table.',
+      tagline: 'Ten card games of Vietnam, the Philippines, Indonesia, Thailand, Japan and Korea.',
+      short: 'Tongits, Phom, Sâm Lốc, Daifugo, Shichinarabe, Babanuki, One Card, Chinese Poker, Remi and Dummy, against bots or with the phones at your table.',
       icon: '/assets/img/cards/pacific-deck.png',
       status: 'available',
       play: 'com.nessaid.expresspacificdeck',
       privacy: true,
       together: true,
       tags: ['Cards', 'Bluetooth', 'No internet', 'Play nearby'],
-      facts: [['Games', 'Eight'], ['Players', '2 to 6, by game; bots fill the rest'], ['Languages', '21'], ['Internet', 'Not needed'], ['Connects over', 'Bluetooth, Wi-Fi or Nearby'], ['Real money', 'None']],
+      facts: [['Games', 'Ten'], ['Players', '2 to 6, by game; bots fill the rest'], ['Languages', '21'], ['Internet', 'Not needed'], ['Connects over', 'Bluetooth, Wi-Fi or Nearby'], ['Real money', 'None']],
       help: [
-        { slug: 'rules', title: 'The rules of the eight games', summary: 'Tongits, Phom, Sâm Lốc, Daifugo, Shichinarabe, Babanuki, One Card and Chinese Poker, as the app plays them.' },
+        { slug: 'rules', title: 'The rules of the ten games', summary: 'Tongits, Phom, Sâm Lốc, Daifugo, Shichinarabe, Babanuki, One Card, Chinese Poker, Remi and Dummy, as the app plays them.' },
         { slug: 'host-a-table', title: 'Host a table', summary: 'One phone hosts the table: it deals, and the others join it.' },
         { slug: 'join-a-table', title: 'Join a table', summary: 'Tap Join a table and choose the same way the host chose.' },
         { slug: 'ways-to-connect', title: 'Ways to connect', summary: 'Wi-Fi: every phone on the same Wi-Fi network.' },
@@ -778,7 +778,7 @@ window.NAS_CATALOG = {
       ],
       videos: [
         { youtube: '1Ccx1K-IMYw', short: true, title: 'Pacific Deck',
-          summary: 'Eight card games of Vietnam, the Philippines, Japan and Korea, played at one table.' }
+          summary: 'Card games of Vietnam, the Philippines, Japan and Korea, played at one table.' }
       ]
     },
     {
@@ -833,17 +833,17 @@ window.NAS_CATALOG = {
       slug: 'banker-deck',
       section: 'cards',
       name: 'Banker Deck',
-      tagline: 'Ten banking card games from around the world.',
-      short: 'Blackjack, Baccarat, Oicho-Kabu, Andar Bahar, Dragon Tiger, Siete y medio, Xì Dách, Liêng, Pok Deng and Lucky 9, against bots or with the phones at your table.',
+      tagline: 'Eleven banking card games from around the world.',
+      short: 'Blackjack, Baccarat, Oicho-Kabu, Andar Bahar, Dragon Tiger, Siete y medio, Xì Dách, Liêng, Pok Deng, Lucky 9 and Shan Koe Mee, against bots or with the phones at your table.',
       icon: '/assets/img/cards/banker-deck.png',
       status: 'available',
       play: 'com.nessaid.expressbankerdeck',
       privacy: true,
       together: true,
       tags: ['Cards', 'Bluetooth', 'No internet', 'Play nearby'],
-      facts: [['Games', 'Ten'], ['Players', '1 to 6; bots fill the rest'], ['Languages', '22'], ['Internet', 'Not needed'], ['Connects over', 'Bluetooth, Wi-Fi or Nearby'], ['Real money', 'None']],
+      facts: [['Games', 'Eleven'], ['Players', '1 to 6; bots fill the rest'], ['Languages', '22'], ['Internet', 'Not needed'], ['Connects over', 'Bluetooth, Wi-Fi or Nearby'], ['Real money', 'None']],
       help: [
-        { slug: 'rules', title: 'The rules of the ten games', summary: 'Blackjack, Baccarat, Oicho-Kabu, Andar Bahar, Dragon Tiger, Siete y medio, Xì Dách, Liêng, Pok Deng and Lucky 9, as the app plays them.' },
+        { slug: 'rules', title: 'The rules of the eleven games', summary: 'Blackjack, Baccarat, Oicho-Kabu, Andar Bahar, Dragon Tiger, Siete y medio, Xì Dách, Liêng, Pok Deng, Lucky 9 and Shan Koe Mee, as the app plays them.' },
         { slug: 'host-a-table', title: 'Host a table', summary: 'One phone hosts the table: it deals, and the others join it.' },
         { slug: 'join-a-table', title: 'Join a table', summary: 'Tap Join a table and choose the same way the host chose.' },
         { slug: 'ways-to-connect', title: 'Ways to connect', summary: 'Wi-Fi: every phone on the same Wi-Fi network.' },
