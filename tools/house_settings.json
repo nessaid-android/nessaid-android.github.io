@@ -5,6 +5,7 @@
   "share_cooloff_minutes": 10,
   "hidden": [],
   "house_hold_on_fail": true,
+  "networks": {"admob": false},
   "running_ads_rate": {
     "after_days": 2,
     "per_day": 1,
