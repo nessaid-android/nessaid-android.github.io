@@ -4,7 +4,7 @@
   "share_percent": 25,
   "share_cooloff_minutes": 10,
   "hidden": [],
-  "house_hold_on_fail": true,
+  "house_hold_on_fail": false,
   "networks": {"admob": false},
   "running_ads_rate": {
     "after_days": 2,
